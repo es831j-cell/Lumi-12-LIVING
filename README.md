@@ -1,2 +1,2 @@
-# Lumi-12-LIVING
-Created by APK Factory
+Lumi v0.12 – Living Lumi
+Install this package over v0.11 using APK Factory.
